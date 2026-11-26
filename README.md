@@ -1,4 +1,3 @@
-
 # 🎙️ CallSign
 
 **A voice-controlled AI assistant you name yourself.** Pick an avatar, give your assistant a name, and that name becomes its wake word. Say it, and CallSign searches Google and YouTube, plays songs, opens websites, tells you the time, or answers your questions, all hands-free.
